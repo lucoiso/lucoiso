@@ -1,4 +1,4 @@
-[![lucoiso](https://github-stats-extended.vercel.app/api?username=lucoiso)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=lucoiso&hide_title=true&include_all_commits=true&disable_animations=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=lucoiso&hide_title=true&include_all_commits=true&disable_animations=true&theme=dark_github)
 
 ## About
 
